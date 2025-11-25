@@ -62,5 +62,8 @@ for i in range(0,10,1): # kezdo, zaro nem veszi fel, lepesköz
 def for10tabla():
     tabla = []
 
-    for i in range(0,11,1):
-        
+    for i in range(0, 10, 1):
+        tabla.append([])
+        for j in range(0, 10, 1): 
+            tabla[i].append((i+1)*(j+1)) 
+    return tabla
